@@ -1,6 +1,6 @@
 Welcome to the dev.eessi.io-mtw wiki!
 
-For detailed descriptions of how to use this repository, refer to the [documentation](https://www.eessi.io/docs/adding_software/adding_development_software/)
+For detailed descriptions of how to use this repository, refer to the [documentation](https://www.eessi.io/docs/adding_software/adding_development_software/).
 
 Here are the currently working commands to build with the bot:
 
