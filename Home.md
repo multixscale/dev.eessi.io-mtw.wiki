@@ -4,14 +4,15 @@ For detailed descriptions of how to use this repository, refer to the [documenta
 
 Here are the currently working commands to build with the bot:
 
-2023.06
+## Deployt to EESSI version 2023.06
 ```
 bot: build repo:dev.eessi.io-2023.06 instance:dev.eessi.io-bot-mtw-aws for:arch=aarch64/neoverse_n1
 bot: build repo:dev.eessi.io-2023.06 instance:dev.eessi.io-bot-mtw-aws for:arch=aarch64/neoverse_v1
 bot: build repo:dev.eessi.io-2023.06 instance:dev.eessi.io-bot-mtw-aws for:arch=x86_64/amd/zen2
 bot: build repo:dev.eessi.io-2023.06 instance:dev.eessi.io-bot-mtw-aws for:arch=x86_64/amd/zen4
 ```
-2025.06
+
+## Deploy to EESSI version 2025.06
 ```
 bot: build repo:dev.eessi.io-2025.06 instance:dev.eessi.io-bot-mtw-aws for:arch=aarch64/neoverse_n1
 bot: build repo:dev.eessi.io-2025.06 instance:dev.eessi.io-bot-mtw-aws for:arch=aarch64/neoverse_v1
